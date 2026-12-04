@@ -127,9 +127,7 @@ To ensure transparent operation in field deployments, please note the following 
 
 ## 📦 Installation & Usage
 
-
-
-### Linux (Ubuntu / Debian `amd64`)
+### Linux (Ubuntu / Debian `amd64`) [`zr10-gimbal-station_1.0.0_amd64.deb`](https://github.com/narimonjonmurodov/siyi-zr10-gimbal-station/releases/download/v1.0.0/zr10-gimbal-station_1.0.0_amd64.deb)
 
 ```bash
 
@@ -141,7 +139,7 @@ zr10-gimbal-station
 
 
 
-### Windows (64-bit)
+### Windows (64-bit) [`ZR10-Gimbal-Station-Setup.exe`](https://github.com/narimonjonmurodov/siyi-zr10-gimbal-station/releases/download/v1.0.0/ZR10-Gimbal-Station-Setup.exe)
 
 1. Run `ZR10-Gimbal-Station-Setup.exe` and complete the installation wizard.
 
