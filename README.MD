@@ -1,10 +1,21 @@
-# ZR10 Gimbal Station
 
+<div align="center">
 
+# SIYI ZR10 Gimbal Station
 
-A lightweight, standalone desktop control and live RTSP monitoring application built specifically for the **SIYI ZR10** optical gimbal camera.
+<p>
+  <img src="./assets/logo.png" alt="Ground Control Station Logo" width="140">
+</p>
 
+**Standalone desktop gimbal control, optical zoom, autofocus, and low-latency RTSP video viewer for the SIYI ZR10.**
 
+*Engineered by Murodov Narimonjon Muxtorovich*
+
+![Platform](https://img.shields.io/badge/PLATFORM-WINDOWS_%7C_LINUX_(UBUNTU%2FDEBIAN)-111827?style=for-the-badge)
+![Hardware](https://img.shields.io/badge/HARDWARE-SIYI_ZR10_%7C_FW_v0.4.3-0284C7?style=for-the-badge)
+![Release](https://img.shields.io/badge/RELEASE-STANDALONE_DESKTOP_STATION-16A34A?style=for-the-badge)
+
+</div>
 
 ---
 
